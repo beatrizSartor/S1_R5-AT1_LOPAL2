@@ -1,25 +1,17 @@
-let opcao;
-
+let soma = 0;
+let contador = 0;
+let numero;
 do {
-    opcao = prompt(
-        "Escolha uma opção:\n" +
-        "1 - Inserir produto\n" +
-        "2 - Listar produtos\n" +
-        "3 - Sair"
-    );
-    switch (opcao) {
-        case "1":
-            alert("Você escolheu: Inserir produto");
-            break;
-        case "2":
-            alert("Você escolheu: Listar produtos");
-            break;
-        case "3":
-            alert("Sistema encerrado");
-            break;
-        default:
-            alert("Opção inválida! Tente novamente.");
-            break;
-    }
-} while (opcao !== "3");
-alert("Sistema encerrado")
+numero = Number(prompt("Digite um número (ou 0 para parar):"));
+ if (numero !== 0) {
+        soma = soma + numero; 
+        contador++;           
+ }
+ } while (numero !== 0);
+ let media = contador > 0 ? soma / contador : 0;
+ alert(
+    `Resultados:\n\n 
+    • Quantidade de números digitados: ${contador}\n 
+    • Soma total: ${soma}\n 
+    • Média: ${media}`
+);
